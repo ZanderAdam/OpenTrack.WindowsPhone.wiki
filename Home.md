@@ -13,8 +13,13 @@ This uses OpenTrack UDP instead of FreePie UDP
 
 Requirements
 -------------
-- Windows Phone 8.1 with **Gyroscope**
+- Windows Phone 8.1
 - Way to mount the phone on your head
+
+### Data Source Requirements ###
+
+**Gyroscope**  
+The phone has to have a built in Gyroscope for this data source to work. This is the default requirement for your phone.
 
 Setup
 -------------
