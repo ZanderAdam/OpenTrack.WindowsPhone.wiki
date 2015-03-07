@@ -1,4 +1,4 @@
-## Phone Gyroscope Mapping 
+## Open Track Mapping 
 
 Yaw mapping
 
