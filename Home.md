@@ -1,4 +1,4 @@
-OpenTrack Head Tracking using Windows Phone
+Windows Phone Head Tracking
 ===================
 
 
