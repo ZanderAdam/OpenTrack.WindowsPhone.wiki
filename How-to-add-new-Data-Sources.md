@@ -27,4 +27,4 @@ public enum SensorReaderType
 }
 ```
 
-And that's it. The rest will fall in place. Create a new pull request for your code. Once accepted it will be released in the next version. If you would like to be mentioned in the credits, make sure to include the name you would like to use in the pull request description. 
+And that's it. The rest will fall in place. Create a new pull request for your code. Once accepted it will be released in the next version. If the mapping for the new data source differs from default Gyroscope, please create a new wiki page with the instructions. If you would like to be mentioned in the credits, make sure to include the name you would like to use in the pull request description. 
